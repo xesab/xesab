@@ -34,10 +34,6 @@
 
 ## <img src="https://user-images.githubusercontent.com/74038190/216122028-c05b52fb-983e-4ee8-8811-6f30cd9ea5d5.png" width="34" alt="" /> GitHub stats
 
-<p align="center">
-  <img src="./github-metrics.svg" alt="GitHub metrics" />
-</p>
-
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/xesab/xesab/output/pacman-contribution-graph-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/xesab/xesab/output/pacman-contribution-graph.svg">
